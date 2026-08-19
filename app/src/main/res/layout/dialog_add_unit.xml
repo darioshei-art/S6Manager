@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layoutDirection="rtl">
+
+    <EditText android:id="@+id/editUnitNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="شماره واحد" android:inputType="text" />
+
+    <EditText android:id="@+id/editOwnerName" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="نام مالک" android:layout_marginTop="10dp" android:inputType="textPersonName" />
+
+    <EditText android:id="@+id/editOwnerPhone" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="شماره تلفن مالک" android:layout_marginTop="10dp" android:inputType="phone" />
+
+    <CheckBox android:id="@+id/checkHasTenant" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="این واحد مستاجر دارد" android:layout_marginTop="10dp" android:textColor="@color/white" />
+
+    <EditText android:id="@+id/editTenantName" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="نام مستاجر" android:layout_marginTop="10dp" android:inputType="textPersonName" />
+
+    <EditText android:id="@+id/editTenantPhone" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="شماره تلفن مستاجر" android:layout_marginTop="10dp" android:inputType="phone" />
+
+    <EditText android:id="@+id/editCharge" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="شارژ مختص این واحد (تومان)" android:layout_marginTop="10dp" android:inputType="number" />
+
+</LinearLayout>
+</ScrollView>

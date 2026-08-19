@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مدیریت بلوک S6</string>
+    <string name="welcome_title">به پنل مدیریت بلوک S6 خوش آمدید</string>
+    <string name="username_hint">نام کاربری</string>
+    <string name="password_hint">رمز عبور</string>
+    <string name="login_button">ورود</string>
+    <string name="change_credentials">تغییر نام کاربری / رمز عبور</string>
+    <string name="wrong_credentials">نام کاربری یا رمز عبور اشتباه است</string>
+    <string name="fund_balance">موجودی صندوق</string>
+    <string name="menu_units">ثبت واحد‌ها</string>
+    <string name="menu_debt_deposit">ثبت بدهی و واریزی</string>
+    <string name="menu_group_charge">ثبت شارژ گروهی</string>
+    <string name="menu_sync_balance">همگام‌سازی موجودی صندوق</string>
+    <string name="menu_reports">گزارش‌گیری</string>
+    <string name="menu_future_plans">مدیریت برنامه‌های آینده</string>
+    <string name="menu_logout">خروج امن</string>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:layoutDirection="rtl">
+
+    <View
+        android:id="@+id/colorBar"
+        android:layout_width="6dp"
+        android:layout_height="match_parent"
+        android:background="@color/red_debt" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="10dp">
+
+        <TextView
+            android:id="@+id/textReportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            tools:text="واحد ۳ — مستاجر — بدهی"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <TextView
+            android:id="@+id/textReportDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold_light"
+            android:textSize="12sp"
+            tools:text="شارژ گروهی — ۲۶ مرداد ۱۴۰۵"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <TextView
+            android:id="@+id/textReportStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/green_deposit"
+            android:textSize="12sp"
+            android:visibility="gone"
+            tools:text="پرداخت شد"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/textReportAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold"
+            android:textStyle="bold"
+            tools:text="500,000 تومان"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <TextView
+            android:id="@+id/buttonMarkPaid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="پرداخت شد"
+            android:textColor="@color/gold"
+            android:padding="6dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>

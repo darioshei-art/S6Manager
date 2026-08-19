@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/navy_dark"
+    android:layoutDirection="rtl">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/navy"
+        app:title="@string/menu_debt_deposit"
+        app:titleTextColor="@color/gold"
+        app:navigationIcon="@android:drawable/ic_menu_revert"
+        xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="نوع تراکنش" android:textColor="@color/gold_light" android:layout_marginBottom="6dp" />
+
+            <RadioGroup android:id="@+id/radioGroupType" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal">
+
+                <RadioButton android:id="@+id/radioDebt" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="بدهی" android:textColor="@color/white" android:checked="true" />
+                <RadioButton android:id="@+id/radioDeposit" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="واریزی" android:textColor="@color/white" />
+                <RadioButton android:id="@+id/radioRepair" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="هزینه تعمیرات بلوک" android:textColor="@color/white" />
+
+            </RadioGroup>
+
+            <EditText android:id="@+id/editUnitNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="شماره واحد (برای هزینه تعمیرات خالی بگذارید)" android:layout_marginTop="16dp" android:inputType="text" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="پرداخت‌کننده" android:textColor="@color/gold_light" android:layout_marginTop="16dp" />
+
+            <RadioGroup android:id="@+id/radioGroupPayer" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal">
+
+                <RadioButton android:id="@+id/radioOwner" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="مالک" android:textColor="@color/white" android:checked="true" />
+                <RadioButton android:id="@+id/radioTenant" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="مستاجر" android:textColor="@color/white" />
+
+            </RadioGroup>
+
+            <EditText android:id="@+id/editAmount" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="مبلغ (تومان)" android:layout_marginTop="16dp" android:inputType="number" />
+
+            <EditText android:id="@+id/editDescription" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="توضیحات" android:layout_marginTop="16dp" android:inputType="textMultiLine" android:minLines="2" />
+
+            <TextView android:id="@+id/textDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:textColor="@color/gold" android:textSize="16sp" />
+
+            <Button android:id="@+id/buttonSubmit" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="ثبت" android:backgroundTint="@color/gold" android:textColor="@color/navy_dark"
+                android:layout_marginTop="24dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

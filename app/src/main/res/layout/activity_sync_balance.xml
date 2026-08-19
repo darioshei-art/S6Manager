@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/navy_dark"
+    android:layoutDirection="rtl">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/navy"
+        app:title="@string/menu_sync_balance"
+        app:titleTextColor="@color/gold"
+        app:navigationIcon="@android:drawable/ic_menu_revert" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="موجودی فعلی ثبت‌شده در سیستم"
+            android:textColor="@color/gold_light" />
+
+        <TextView
+            android:id="@+id/textCurrentBalance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/editNewBalance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="موجودی واقعی صندوق (تومان)"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/buttonSync"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="همگام‌سازی"
+            android:backgroundTint="@color/gold"
+            android:textColor="@color/navy_dark"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</LinearLayout>

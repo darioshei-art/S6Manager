@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_units"
+        android:title="@string/menu_units" />
+    <item
+        android:id="@+id/nav_debt_deposit"
+        android:title="@string/menu_debt_deposit" />
+    <item
+        android:id="@+id/nav_group_charge"
+        android:title="@string/menu_group_charge" />
+    <item
+        android:id="@+id/nav_sync_balance"
+        android:title="@string/menu_sync_balance" />
+    <item
+        android:id="@+id/nav_reports"
+        android:title="@string/menu_reports" />
+    <item
+        android:id="@+id/nav_future_plans"
+        android:title="@string/menu_future_plans" />
+    <item
+        android:id="@+id/nav_logout"
+        android:title="@string/menu_logout" />
+</menu>

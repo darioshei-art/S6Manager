@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/navy_dark"
+    android:layoutDirection="rtl">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/navy"
+        app:title="@string/menu_group_charge"
+        app:titleTextColor="@color/gold"
+        app:navigationIcon="@android:drawable/ic_menu_revert" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/textDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gold"
+                android:layout_marginBottom="16dp" />
+
+            <!-- بخش اول: شارژ گروهی بر اساس شارژ ثبت‌شده هر واحد -->
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/navy"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="5dp"
+                android:layout_marginBottom="18dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="۱) شارژ گروهی بر اساس شارژ ثبت‌شده‌ی هر واحد"
+                        android:textColor="@color/gold"
+                        android:textStyle="bold"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        android:lineSpacingExtra="3dp"
+                        android:text="این حالت از همون مبلغ شارژی استفاده می‌کنه که برای هر واحد، جداگانه در بخش «ثبت واحد‌ها» ثبت کرده‌ای. یعنی اگه واحد ۱ شارژش ۵۰۰,۰۰۰ و واحد ۲ شارژش ۷۰۰,۰۰۰ باشه، برای هرکدوم همون مبلغ خودش ثبت می‌شه. اگه واحدی مستاجر داشته باشه، بدهی برای مستاجر ثبت می‌شه و اگه نداشته باشه، خودکار برای مالک ثبت می‌شه." />
+
+                    <Button
+                        android:id="@+id/buttonRunPerUnitCharge"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="اجرای شارژ گروهی بر اساس شارژ هر واحد"
+                        android:backgroundTint="@color/gold"
+                        android:textColor="@color/navy_dark"
+                        android:layout_marginTop="14dp" />
+
+                    <ProgressBar
+                        android:id="@+id/progressBarPerUnit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp" />
+
+                    <TextView
+                        android:id="@+id/textResultPerUnit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/green_deposit"
+                        android:gravity="center"
+                        android:layout_marginTop="10dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- بخش دوم: شارژ گروهی با مبلغ دلخواه -->
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/navy"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="۲) شارژ گروهی با مبلغ دلخواه"
+                        android:textColor="@color/gold"
+                        android:textStyle="bold"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        android:lineSpacingExtra="3dp"
+                        android:text="این حالت شارژ ثبت‌شده‌ی هر واحد رو نادیده می‌گیره و یک مبلغ یکسان که همین الان خودت وارد می‌کنی (مثلاً برای یک هزینه‌ی موقت یا فوری) رو برای همه‌ی واحدها ثبت می‌کنه. اینجا هم تشخیص مالک/مستاجر خودکاره." />
+
+                    <EditText
+                        android:id="@+id/editCustomAmount"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="مبلغ دلخواه برای همه‌ی واحدها (تومان)"
+                        android:inputType="number"
+                        android:layout_marginTop="12dp" />
+
+                    <Button
+                        android:id="@+id/buttonRunCustomCharge"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="اجرای شارژ گروهی با مبلغ دلخواه"
+                        android:backgroundTint="@color/gold_light"
+                        android:textColor="@color/navy_dark"
+                        android:layout_marginTop="14dp" />
+
+                    <ProgressBar
+                        android:id="@+id/progressBarCustom"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp" />
+
+                    <TextView
+                        android:id="@+id/textResultCustom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/green_deposit"
+                        android:gravity="center"
+                        android:layout_marginTop="10dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

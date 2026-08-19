@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_dark">#0A1A33</color>
+    <color name="navy">#12294D</color>
+    <color name="navy_light">#1D3B66</color>
+    <color name="gold">#D4AF37</color>
+    <color name="gold_light">#F1D888</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red_debt">#E74C3C</color>
+    <color name="green_deposit">#2ECC71</color>
+    <color name="yellow_balance">#F1C40F</color>
+</resources>
